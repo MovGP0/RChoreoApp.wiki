@@ -1,13 +1,25 @@
 # ChoreoApp user guide
 
-ChoreoApp helps formation teams plan where each dancer stands, how they move to the next picture, and when they arrive in the music.
+Plan a formation one picture at a time. Each **scene** records where the dancers stand. A **timestamp** tells them when to arrive. A **movement spline** traces the route between two scenes.
 
-## Your first rehearsal
+[Open ChoreoApp](https://movgp0.github.io/RChoreoApp/) · [Download Four corners (ZIP)](https://raw.githubusercontent.com/wiki/MovGP0/RChoreoApp/examples/Four-corners.zip) · [Browse the source](https://github.com/MovGP0/RChoreoApp)
 
-1. [Open ChoreoApp](https://movgp0.github.io/RChoreoApp/) and choose the folder button in the toolbar.
-2. Open a choreography file or a ZIP archive. If you have a separate MP3, open it after the choreography.
-3. Choose a scene in the list to see that picture on the floor. Start playback to check the transition to the next picture.
-4. Pause before editing. Choose **Move** to change where a dancer stands or **Movement spline** to change the route to the next picture.
-5. Save a copy before experimenting. Use **Archive** to take the routine and its available music and floor plan to another device.
+![Four couples in their opening positions, with the five scenes on the left and music controls below the floor](https://raw.githubusercontent.com/wiki/MovGP0/RChoreoApp/images/overview.png)
 
-The guide describes the toolbar in the current release build. The hosted version may differ until its next manual deployment.
+## Try a 17-second rehearsal
+
+1. Download **Four corners** above and keep the ZIP intact. It contains a choreography for four couples and a 120 BPM practice track.
+2. Open ChoreoApp. If you see the downloads page, choose **Launch web app**. Choose the **folder** at the top right, then **Archive** and select `Four-corners.zip`.
+3. Open the **☰** menu at the top left. Choose **Four corners** and press **▶** at the bottom. Follow the blue and pink dancers numbered **1** from the top left towards the middle of the back row.
+4. Count eight beats. The couples arrive in **Diamond** at 0:04. Pause and move the time slider back to 0:02 to inspect the paths halfway through the change.
+5. Try [reshaping the first curve](https://github.com/MovGP0/RChoreoApp/wiki/Editing-the-floor#change-the-route-between-two-scenes). Save a copy if you want to keep the result.
+
+## Find a task
+
+| I want to… | Start here |
+| --- | --- |
+| Open a routine, replace a track or share a ZIP | [Opening and saving files](https://github.com/MovGP0/RChoreoApp/wiki/Opening-and-saving-files) |
+| Rehearse a passage, set a cue or add a hold | [Scenes and timing](https://github.com/MovGP0/RChoreoApp/wiki/Scenes-and-timing) |
+| Move dancers, turn shoulders and heads, or edit a path | [Editing the floor](https://github.com/MovGP0/RChoreoApp/wiki/Editing-the-floor) |
+
+The screenshots show the English web release build. The hosted app may show an earlier toolbar until the next manual website update.
